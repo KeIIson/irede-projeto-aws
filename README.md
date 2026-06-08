@@ -37,5 +37,5 @@ Adicionar na pasta `prints/`:
 
 ## Comando SSH
 ```bash
-ssh -i ~/AWS/irede-key-pair.pem ec2-user@3.226.251.107
+ssh -i ~/AWS/irede-key-pair.pem ec2-user@000000000
 ```
